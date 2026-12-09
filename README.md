@@ -4,6 +4,9 @@ T3 Brigade Fleet dispatches T3 Code sessions across an allowlisted set of
 machines. It gives operators of several T3 Code hosts one CLI to start work,
 track requests, and recover an uncertain dispatch.
 
+The CLI works with [T3 Code](https://github.com/pingdotgg/t3code) on each
+target machine.
+
 ## Install
 
 Use Python 3.11 or newer. The package has no third-party Python runtime
@@ -48,6 +51,27 @@ exits successfully with `blocked_offline` because the target cannot accept work.
 For a live target, follow the
 [deployment prerequisites](docs/deployment.md#before-a-real-dispatch), then
 [submit and wait for a request](docs/quickstart.md).
+
+## Public commands
+
+Use `t3-fleet` to inspect readiness and capacity, submit and follow work, and
+respond to requests that need operator input.
+
+- `t3-fleet doctor`
+- `t3-fleet capacity`
+- `t3-fleet submit`
+- `t3-fleet status`
+- `t3-fleet wait`
+- `t3-fleet followup`
+- `t3-fleet interrupt`
+- `t3-fleet approve`
+- `t3-fleet answer`
+- `t3-fleet recover`
+- `t3-fleet tick`
+
+`answer` is JSON-stdin-only. See the
+[quick start](docs/quickstart.md#5-inspect-attention-and-completion) for its
+input shape.
 
 ## How it works
 
