@@ -45,8 +45,9 @@ lifecycle tools only for native children.
 Choose `delegate_task` for a selected model native tools cannot run, a
 cross-provider child, or explicitly T3-owned children. `create_threads` and
 `t3_thread_launch` create ordinary top-level conversations, not child tasks.
-Brigade-wired substantial implementation must still use local `brigade run`
-policy. A callable app capability does not replace admission or privacy rules.
+Brigade-wired substantial implementation still follows local Brigade routing,
+admission, and approval policy. A callable app capability does not replace
+admission or privacy rules.
 
 ## Dispatch a child with a usable contract
 

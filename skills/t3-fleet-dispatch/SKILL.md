@@ -40,8 +40,9 @@ options. Respect its child eligibility, constraints, features, and batch limit.
 | Requested batch of top-level sessions sharing this checkout | `create_threads`, retain each thread/run pair |
 | Cross-host fleet work | Local `t3-fleet`, retain qualified request ID and any Brigade delegation ID separately |
 
-Brigade-wired substantial implementation still follows local `brigade run`
-policy. App tools do not bypass routing, admission, privacy, or authorization.
+Brigade-wired substantial implementation still follows local Brigade routing,
+admission, and approval policy. App tools do not bypass routing, admission,
+privacy, or authorization.
 Child prompts are self-contained: T3 delegation does not copy parent history.
 Assign file ownership, coordinate writers, and specify outputs and verification.
 Async completion wakes the parent. Finish independent work, then yield if only
